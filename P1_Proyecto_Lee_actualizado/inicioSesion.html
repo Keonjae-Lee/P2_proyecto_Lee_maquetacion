@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Inicio de Sesión</title>
+    <link rel="icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdiNGdg7AXxwoabv2VXD59iZly1WVa2J6XXg&s" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/general.css">
+    <link rel="stylesheet" href="css/inicioSesion.css">
+</head>
+
+<header>
+        <h1 class="app-titulo">EcuaConect</h1>
+        <div class="header-logo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdiNGdg7AXxwoabv2VXD59iZly1WVa2J6XXg&s"
+                alt="Logo" width="120" height="120">
+        </div>
+    </header>
+    
+<body>
+
+    <section class="auth-section">
+        <h1>Inicio de Sesión</h1>
+        <p>Ingrese sus credenciales para acceder al sistema</p>
+
+        <form action="principal.html" method="post" class="auth-form">
+
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required><br><br>
+
+            <label for="password">Contraseña:</label>
+            <input type="password" id="password" name="password" placeholder="Ingrese su contraseña" required
+                minlength="8" maxlength="16"
+                pattern="(?=.*[A-Za-z])(?=.*\d)(?=.*[@$!%*?&.#_-])[A-Za-z\d@$!%*?&.#_-]{8,16}"
+                title="Debe incluir letras, números y al menos un carácter especial (@$!%*?&.#_-)"><br>
+
+            <p class="hint-text">Entre 8 y 16 caracteres, con letras, números y un carácter especial.</p>
+
+            <p class="link-registro">
+                <a href="registro.html">¿No tienes cuenta? Crea una</a>
+            </p>
+
+            <button type="submit" class="btn-primary">Iniciar Sesión</button><br><br>
+            <button type="button" class="btn-secondary">
+                <i class="fab fa-google"></i> Google
+            </button>
+
+        </form>
+    </section>
+
+    <footer class="auth-footer">
+        <p>Creado por Keonjae Lee</p>
+        <p>Clase de Fundamentos Web</p>
+    </footer>
+
+</body>
+
+</html>

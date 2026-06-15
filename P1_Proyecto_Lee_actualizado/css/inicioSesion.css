@@ -1,0 +1,144 @@
+/*
+======================================
+inicioSesion.css
+Estilos exclusivos para inicioSesion.html
+======================================
+*/
+
+/*
+======================================
+Bloque de body
+======================================
+*/
+body {
+    background-color: rgb(245, 240, 232);
+    align-items: center;
+    font-family: Arial, sans-serif;
+    color: rgb(0, 0, 0);
+}
+
+/*
+======================================
+Bloque de header
+======================================
+*/
+
+.app-titulo {
+    background-color: rgb(231, 156, 51);
+    padding: 1%;
+    color: #ffffff;
+    margin: 0;
+}
+
+.header-logo {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.header-logo img {
+    border-radius: 50%;
+}
+/*
+======================================
+Bloque de sección principal
+======================================
+*/
+
+.auth-section {
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.auth-section h1 {
+    text-align: center;
+}
+
+.auth-section > p {
+    color: rgb(118, 118, 118);
+    text-align: center;
+}
+
+/*
+======================================
+Bloque de formulario
+======================================
+*/
+
+.auth-form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 30px;
+    width: 400px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.auth-form label {
+    display: block;
+}
+
+.auth-form input[type="email"],
+.auth-form input[type="password"] {
+    padding: 10px;
+    width: 60%;
+    border: 1px solid;
+    border-radius: 15px;
+}
+
+.auth-form .hint-text {
+    color: #777;
+    font-size: 0.7rem;
+}
+
+.auth-form .link-registro a {
+    color: #777;
+    font-size: 0.9rem;
+}
+
+/*
+======================================
+Bloque de botones
+======================================
+*/
+
+.btn-primary {
+    width: 65%;
+    padding: 10px;
+    background-color: #d4763b;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-secondary {
+    width: 65%;
+    padding: 10px;
+    background-color: #f0ecea;
+    color: rgb(0, 0, 0);
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+/*
+======================================
+Bloque de footer
+======================================
+*/
+
+.auth-footer {
+    background-color: rgb(231, 156, 51);
+    margin-top: 40px;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+.auth-footer p {
+    margin: 0;
+    color: white;
+    text-align: center;
+}

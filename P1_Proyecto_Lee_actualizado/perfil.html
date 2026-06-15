@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil - EcuaConect</title>
+    <link rel="icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdiNGdg7AXxwoabv2VXD59iZly1WVa2J6XXg&s"
+        type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/general.css">
+    <link rel="stylesheet" href="css/perfil.css">
+</head>
+
+
+<body>
+
+    <h1 class="app-titulo">EcuaConect</h1>
+
+    <nav class="bottom-nav">
+        <a href="principal.html"><i class="fa-solid fa-house" title="Home"></i></a>
+        <a href="catalogo.html"><i class="fa-solid fa-list" title="Catálogo"></i></a>
+        <a href="carrito.html"><i class="fa-solid fa-shopping-cart" title="Carrito"></i></a>
+        <a href="perfil.html"><i class="fa-solid fa-user" title="Perfil"></i></a>
+    </nav>
+
+    <main class="app-main">
+
+        <h2><i class="fa-solid fa-user fa-xl"></i> Mi Perfil</h2>
+
+        <div class="perfil-usuario">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdiNGdg7AXxwoabv2VXD59iZly1WVa2J6XXg&s"
+                alt="Foto de perfil">
+            <div>
+                <p class="nombre">Keonj Lee</p>
+                <p class="email">keonj.lee@email.com</p>
+                <p class="miembro">Miembro desde 2026</p>
+            </div>
+        </div>
+
+        <div class="card datos-personales">
+            <p class="card-subtitulo">Datos Personales</p>
+
+            <div class="campo-dato">
+                <p class="etiqueta">Nombres</p>
+                <p class="valor">Keon</p>
+            </div>
+            <div class="campo-dato">
+                <p class="etiqueta">Apellidos</p>
+                <p class="valor">Lee</p>
+            </div>
+            <div class="campo-dato">
+                <p class="etiqueta">Fecha de Nacimiento</p>
+                <p class="valor">19 de febreo de 2005</p>
+            </div>
+            <div class="campo-dato">
+                <p class="etiqueta">Género</p>
+                <p class="valor">Masculino</p>
+            </div>
+            <div class="campo-dato">
+                <p class="etiqueta">Teléfono</p>
+                <p class="valor">0987654321</p>
+            </div>
+            <div class="campo-dato">
+                <p class="etiqueta">Nivel de Inglés</p>
+                <progress value="60" max="100"></progress>
+                <samp>60%</samp>
+            </div>
+            <div class="campo-dato">
+                <p class="etiqueta">Nivel de comercio</p>
+                <meter value="70" max="100"></meter>
+                <samp>70%</samp>
+            </div>
+        </div>
+
+        <!-- Mis pedidos -->
+        <div class="card">
+            <div class="mis-pedidos-header">
+                <p>Mis Pedidos</p>
+                <a href="#">Ver todos</a>
+            </div>
+
+            <div class="pedido-item">
+                <img src="https://www.pimkay.com/wp-content/uploads/2022/02/Capa-de-Macana-Azul-1.jpg"
+                    alt="Poncho Azul">
+                <div class="info">
+                    <p class="nombre">Poncho Azul</p>
+                    <p class="fecha">12 de enero de 2024</p>
+                </div>
+                <p class="precio">$30</p>
+            </div>
+
+            <div class="pedido-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdiNGdg7AXxwoabv2VXD59iZly1WVa2J6XXg&s"
+                    alt="Jarrón">
+                <div class="info">
+                    <p class="nombre">Jarrón de Barro Negro</p>
+                    <p class="fecha">3 de febrero de 2024</p>
+                </div>
+                <p class="precio">$45</p>
+            </div>
+        </div>
+
+        <!-- Tabla de compras -->
+        <div class="tabla-compras">
+            <table>
+                <h4>Resumen de compras realizadas</h4>
+                <tr>
+                    <th>Producto</th>
+                    <th>Precio</th>
+                    <th>Cantidad</th>
+                    <th>Imagen</th>
+                </tr>
+                <tr>
+                    <td>Poncho Azul</td>
+                    <td>$30</td>
+                    <td>1</td>
+                    <td><img src="https://www.pimkay.com/wp-content/uploads/2022/02/Capa-de-Macana-Azul-1.jpg"
+                            alt="Poncho Azul"></td>
+                </tr>
+                <tr>
+                    <td>Jarrón de Barro Negro</td>
+                    <td>$45</td>
+                    <td>1</td>
+                    <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdiNGdg7AXxwoabv2VXD59iZly1WVa2J6XXg&s"
+                            alt="Jarrón de Barro Negro"></td>
+                </tr>
+            </table>
+        </div><br><br>
+
+        <!-- Acciones -->
+        <div class="perfil-acciones">
+            <button class="btn-editar-perfil">Editar perfil</button>
+            <button href="inicioSesion.html" class="btn-cerrar-sesion">Cerrar sesión</button>
+        </div><br>
+
+    </main>
+
+    <footer>
+        <p> <i class="fa-solid fa-copyright"></i> 2026 EcuaConect. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+
+</html>

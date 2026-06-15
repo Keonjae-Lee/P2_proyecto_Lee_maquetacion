@@ -1,0 +1,163 @@
+/*
+======================================
+carrito.css
+Estilos exclusivos para carrito.html
+======================================
+*/
+
+
+/*
+======================================
+Bloque de item del carrito
+======================================
+*/
+
+.carrito-item {
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.carrito-item img {
+    width: 70px;
+    height: 70px;
+    border-radius: 8px;
+}
+
+.carrito-item .info {
+    flex: 1;
+}
+
+.carrito-item .info .nombre {
+    margin: 0;
+    font-weight: bold;
+}
+
+.carrito-item .info .vendedor {
+    margin: 4px 0 0;
+    color: #777;
+    font-size: 0.85rem;
+}
+
+.carrito-item .info .precio {
+    margin: 4px 0 0;
+    color: #c0622a;
+    font-size: 1rem;
+}
+
+.carrito-item .cantidad {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.carrito-item .cantidad p {
+    margin: 0;
+}
+
+.btn-cantidad {
+    padding: 4px 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background-color: white;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.carrito-item .btn-eliminar {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 1.2rem;
+    padding: 0;
+}
+
+/*
+======================================
+Bloque de resumen del pedido
+======================================
+*/
+
+.resumen-pedido {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 10px;
+}
+
+.resumen-pedido .resumen-titulo {
+    font-size: 0.8rem;
+    color: #777;
+    margin: 0 0 12px;
+    text-transform: uppercase;
+}
+
+.resumen-fila {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.resumen-fila p {
+    margin: 0;
+}
+
+.resumen-fila .label {
+    color: #555;
+}
+
+.resumen-fila .envio {
+    color: #777;
+}
+
+.resumen-total {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #ddd;
+    padding-top: 12px;
+    margin-top: 8px;
+}
+
+.resumen-total p {
+    margin: 0;
+}
+
+.resumen-total .total-label {
+    font-weight: bold;
+}
+
+.resumen-total .total-precio {
+    font-weight: bold;
+    color: #c0622a;
+    font-size: 1.2rem;
+}
+
+.resumen-acciones {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.btn-outline {
+    flex: 1;
+    padding: 15px;
+    border: 2px solid #c0622a;
+    background-color: white;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.btn-pagar {
+    flex: 1;
+    padding: 15px;
+    background-color: #c0622a;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+}

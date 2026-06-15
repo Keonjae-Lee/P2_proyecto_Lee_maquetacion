@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo - EcuaConect</title>
+    <link rel="icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdiNGdg7AXxwoabv2VXD59iZly1WVa2J6XXg&s"
+        type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/general.css">
+    <link rel="stylesheet" href="css/catalogo.css">
+</head>
+
+<body>
+
+    <h1 class="app-titulo">EcuaConect</h1>
+
+    <nav class="bottom-nav">
+        <a href="principal.html"><i class="fa-solid fa-house" title="Home"></i></a>
+        <a href="catalogo.html"><i class="fa-solid fa-list" title="Catálogo"></i></a>
+        <a href="carrito.html"><i class="fa-solid fa-shopping-cart" title="Carrito"></i></a>
+        <a href="perfil.html"><i class="fa-solid fa-user" title="Perfil"></i></a>
+    </nav>
+
+    <main class="app-main">
+
+        <h2><i class="fa-solid fa-cart-shopping fa-xl"></i> Catálogo</h2>
+
+        <!-- Sección con Grid: cuadrícula de productos destacados -->
+        <div class="card">
+            <p class="card-subtitulo">Productos Destacados</p>
+
+            <div class="catalogo-grid">
+
+                <div class="catalogo-tarjeta">
+                    <img src="https://www.pimkay.com/wp-content/uploads/2022/02/Capa-de-Macana-Azul-1.jpg"
+                        alt="Poncho Azul">
+                    <p class="nombre">Poncho Azul</p>
+                    <p class="vendedor">Doña Rosa · Otavalo</p>
+                    <p class="calificacion">Calificación: 4,8 ⭐</p>
+                    <p class="precio">$30</p>
+                    <a href="producto.html">Ver más</a>
+                </div>
+
+                <div class="catalogo-tarjeta">
+                    <img src="https://www.pimkay.com/wp-content/uploads/2021/08/Colibri-Azul-768x960.jpg"
+                        alt="Colibrí Azul">
+                    <p class="nombre">Colibrí Azul</p>
+                    <p class="vendedor">Don Carlos · Ibarra</p>
+                    <p class="calificacion">Calificación: 4,6 ⭐</p>
+                    <p class="precio">$20</p>
+                    <a href="producto.html">Ver más</a>
+                </div>
+
+                <div class="catalogo-tarjeta">
+                    <img src="https://huakaldesign.com/cdn/shop/files/1-00737_A.jpg?v=1721044660&width=1920"
+                        alt="Jarrón de Barro">
+                    <p class="nombre">Jarrón de Barro</p>
+                    <p class="vendedor">Doña María · Cuenca</p>
+                    <p class="calificacion">Calificación: 4,7 ⭐</p>
+                    <p class="precio">$45</p>
+                    <a href="producto.html">Ver más</a>
+                </div>
+
+                <div class="catalogo-tarjeta">
+                    <img src="https://i.etsystatic.com/25364145/r/il/f0ce29/7382434569/il_570xN.7382434569_4dxt.jpg"
+                        alt="Manta Tejida">
+                    <p class="nombre">Manta Tejida</p>
+                    <p class="vendedor">Don Carlos · Otavalo</p>
+                    <p class="calificacion">Calificación: 4,9 ⭐</p>
+                    <p class="precio">$25</p>
+                    <a href="producto.html">Ver más</a>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Lista clásica con Flexbox: todos los productos -->
+        <div class="card">
+            <p class="card-subtitulo">Todos los Productos</p>
+
+            <fieldset class="catalogo-fieldset">
+                <div>
+                    <img src="https://www.pimkay.com/wp-content/uploads/2022/02/Capa-de-Macana-Azul-1.jpg"
+                        alt="Poncho Azul">
+                    <div class="info">
+                        <p class="nombre">Poncho Azul</p>
+                        <p class="vendedor">Doña Rosa · Otavalo</p>
+                        <p class="calificacion">Calificación: 4,8</p>
+                    </div>
+                    <div class="precio-col">
+                        <p>$30</p>
+                        <a href="producto.html">Ver más</a>
+                    </div>
+                </div>
+            </fieldset>
+
+            <fieldset class="catalogo-fieldset">
+                <div>
+                    <img src="https://www.pimkay.com/wp-content/uploads/2021/08/Colibri-Azul-768x960.jpg"
+                        alt="Colibrí Azul">
+                    <div class="info">
+                        <p class="nombre">Colibrí Azul</p>
+                        <p class="vendedor">Don Carlos · Ibarra</p>
+                        <p class="calificacion">Calificación: 4,6</p>
+                    </div>
+                    <div class="precio-col">
+                        <p>$20</p>
+                        <a href="producto.html">Ver más</a>
+                    </div>
+                </div>
+            </fieldset>
+
+            <fieldset class="catalogo-fieldset">
+                <div>
+                    <img src="https://huakaldesign.com/cdn/shop/files/1-00737_A.jpg?v=1721044660&width=1920"
+                        alt="Jarrón de Barro">
+                    <div class="info">
+                        <p class="nombre">Jarrón de Barro</p>
+                        <p class="vendedor">Doña María · Cuenca</p>
+                        <p class="calificacion">Calificación: 4,7</p>
+                    </div>
+                    <div class="precio-col">
+                        <p>$45</p>
+                        <a href="producto.html">Ver más</a>
+                    </div>
+                </div>
+            </fieldset>
+
+            <fieldset class="catalogo-fieldset">
+                <div>
+                    <img src="https://i.etsystatic.com/25364145/r/il/f0ce29/7382434569/il_570xN.7382434569_4dxt.jpg"
+                        alt="Manta Tejida">
+                    <div class="info">
+                        <p class="nombre">Manta Tejida</p>
+                        <p class="vendedor">Don Carlos · Otavalo</p>
+                        <p class="calificacion">Calificación: 4,9</p>
+                    </div>
+                    <div class="precio-col">
+                        <p>$25</p>
+                        <a href="producto.html">Ver más</a>
+                    </div>
+                </div>
+            </fieldset>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p><i class="fa-solid fa-copyright"></i> 2026 EcuaConect. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+
+</html>

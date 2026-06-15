@@ -1,0 +1,206 @@
+/*
+======================================
+general.css
+Estilos base comunes para todo el sitio
+======================================
+*/
+
+/*
+======================================
+Bloque de body
+Box Model: box-sizing global para que padding/border
+no afecten el ancho calculado de los elementos
+======================================
+*/
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(245, 240, 232);
+    margin: 0;
+    padding: 0;
+}
+
+/*
+======================================
+Bloque de título
+Box Model: padding, border-radius, margin controlados
+======================================
+*/
+
+h1 {
+    background-color: rgb(231, 156, 51);
+    font-family: 'Arial Black', Arial, sans-serif;
+    padding: 1%;
+    color: #ffffff;
+    margin: 0;
+    padding-bottom: 15px;
+    border-radius: 20px 20px;
+}
+
+/*
+======================================
+Bloque de navegación inferior
+Flexbox: justify-content y alineación de íconos
+Box Model: padding, border, width definidos
+======================================
+*/
+
+.bottom-nav {
+    background-color: white;
+    padding: 10px 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-top: 1px solid #ddd;
+    bottom: 0;
+    width: 100%;
+    border-radius: 20px 20px;
+}
+
+.bottom-nav a {
+    text-decoration: none;
+    color: black;
+    text-align: center;
+    font-size: 0.85rem;
+    padding: 0;
+}
+
+.bottom-nav a:hover {
+    color: #c0622a;
+    text-decoration: none;
+}
+
+/*
+======================================
+Bloque de main
+Box Model: max-width, margin auto, padding
+======================================
+*/
+
+.app-main {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px 30px 100px;
+}
+
+.app-main h2 {
+    color: #c0622a;
+    border-bottom: 2px solid #c0622a;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+/*
+======================================
+Bloque de tarjeta genérica
+Box Model: padding, margin, border-radius, border
+======================================
+*/
+
+.card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 15px;
+    border: 1px solid #eeeeee;
+}
+
+/*
+======================================
+Bloque de sección genérica
+Box Model: padding, margin-bottom, border, border-radius
+======================================
+*/
+
+section {
+    padding: 20px;
+    margin-bottom: 18px;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+}
+
+/*
+======================================
+Bloque de footer
+Box Model: padding, border-top
+======================================
+*/
+
+footer {
+    background-color: rgb(253, 234, 207);
+    text-align: center;
+    padding: 10px 0 70px;
+    color: #989898;
+    font-size: 1.1rem;
+    border-top: 1px solid #e8d5b5;
+}
+
+footer p {
+    padding-top: 20px;
+    margin: 0;
+    text-align: center;
+}
+
+/* ============================================================
+   BLOQUE: RESPONSIVE BÁSICO
+   Cuando la pantalla es pequeña, el menú se acomoda en columna.
+   ============================================================ */
+
+@media (max-width: 700px) {
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        width: 100%;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    main,
+    aside {
+        width: 95%;
+    }
+
+    section,
+    article,
+    aside {
+        padding: 15px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    input,
+    select,
+    textarea,
+    button {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        font-size: 16px;
+    }
+
+    input,
+    select,
+    textarea,
+    button,
+    meter,
+    progress,
+    audio {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        font-size: 16px;
+    }
+}

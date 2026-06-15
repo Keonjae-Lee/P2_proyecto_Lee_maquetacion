@@ -1,0 +1,158 @@
+/*
+======================================
+registro.css
+Estilos exclusivos para registro.html
+======================================
+*/
+
+/*
+======================================
+Bloque de body
+======================================
+*/
+
+body {
+    background-color: rgb(245, 240, 232);
+}
+
+/*
+======================================
+Bloque de header
+======================================
+*/
+
+.app-titulo {
+    background-color: rgb(231, 156, 51);
+    padding: 1%;
+    color: #ffffff;
+    margin: 0;
+}
+
+.header-logo {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.header-logo img {
+    border-radius: 50%;
+}
+
+/*
+======================================
+Bloque de main
+======================================
+*/
+
+.registro-main {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 0 30px 40px;
+}
+
+.registro-main h2 {
+    color: #c0622a;
+    border-bottom: 2px solid #c0622a;
+    padding-bottom: 8px;
+}
+
+/*
+======================================
+Bloque de tarjeta de registro
+======================================
+*/
+
+.registro-card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.registro-card .subtitulo {
+    font-size: 0.8rem;
+    color: #777;
+    margin: 0 0 20px;
+    text-transform: uppercase;
+}
+
+/*
+======================================
+Bloque de campos del formulario
+======================================
+*/
+
+.campo {
+    margin-bottom: 16px;
+}
+
+.campo label {
+    display: block;
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+.campo input,
+.campo select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+.campo select {
+    background-color: white;
+}
+
+.campo-password {
+    margin-bottom: 24px;
+}
+
+/*
+======================================
+Bloque de botones
+======================================
+*/
+
+.registro-acciones {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.btn-registrar {
+    flex: 1;
+    padding: 15px;
+    background-color: #c0622a;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.registro-card .link-login {
+    text-align: center;
+    color: #777;
+    font-size: 0.9rem;
+}
+
+.registro-card .link-login a {
+    color: #c0622a;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/*
+======================================
+Bloque de footer
+======================================
+*/
+
+.registro-footer {
+    text-align: center;
+    padding: 20px 0 70px;
+    color: #aaa;
+    font-size: 0.8rem;
+}

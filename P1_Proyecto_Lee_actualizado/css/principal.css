@@ -1,0 +1,251 @@
+/*
+======================================
+principal.css
+Estilos exclusivos para principal.html
+======================================
+*/
+
+
+/*
+======================================
+Bloque de main
+======================================
+*/
+
+.app-main {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px 30px 100px;
+}
+
+.app-main h2 {
+    color: #c0622a;
+    border-bottom: 2px solid #c0622a;
+    padding-bottom: 8px;
+}
+
+
+/*
+======================================
+Bloque de bienvenida
+======================================
+*/
+
+.bienvenida {
+    background-color: white;
+    border-radius: 20px;
+    padding: 25px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.bienvenida img.logo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.bienvenida .titulo-bienvenida {
+    margin: 0;
+    font-weight: bold;
+    font-size: 1.9rem;
+}
+
+.bienvenida .subtitulo-bienvenida {
+    margin: 8px 0 0;
+    color: #777;
+    font-size: 1rem;
+}
+
+.bienvenida .banner {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/*
+======================================
+Bloque de formulario de búsqueda
+Box Model: border-radius, padding, margin en fieldset
+Flexbox: las categorías se distribuyen en fila con flex-wrap
+======================================
+*/
+
+.form-busqueda {
+    background-color: rgb(255, 255, 255);
+    border-radius: 30px;
+    padding: 5px;
+    margin-bottom: 15px;
+}
+
+.form-busqueda fieldset {
+    border-radius: 20px;
+    border: 1px solid rgb(132, 72, 20);
+    padding: 15px 20px;
+    margin-bottom: 10px;
+}
+
+.form-busqueda h3 {
+    color: #333;
+    margin-bottom: 8px;
+    margin-top: 0;
+}
+
+/* Flexbox: contenedor de checkboxes en fila con wrap */
+.form-busqueda .categorias-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    justify-content: flex-start;
+    margin-bottom: 12px;
+}
+
+.form-busqueda .categorias-flex label {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 12px;
+    background-color: #fdf0e3;
+    border: 1px solid #e0c8aa;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.form-busqueda .categorias-flex input[type="checkbox"] {
+    accent-color: #c0622a;
+    width: auto;
+    margin: 0;
+}
+
+.form-busqueda select {
+    padding: 8px 12px;
+    border-radius: 15px;
+    border: 1px solid #ddd;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.btn-buscar {
+    padding: 10px 20px;
+    background-color: #d4763b;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 1rem;
+    margin-top: 10px;
+}
+
+/*
+======================================
+Bloque de productos destacados
+======================================
+*/
+
+.productos-destacados-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.productos-destacados-header p {
+    font-size: 0.8rem;
+    color: #777;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.productos-destacados-header a {
+    color: #777;
+    text-decoration: none;
+    font-size: 0.85rem;
+    padding: 0;
+}
+
+.producto-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 12px;
+}
+
+.producto-item + .producto-item {
+    border-top: 1px solid #ddd;
+    padding-top: 12px;
+}
+
+.producto-item img {
+    width: 65px;
+    height: 65px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.producto-item .info {
+    flex: 1;
+}
+
+.producto-item .info .nombre {
+    margin: 0;
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+.producto-item .info .vendedor {
+    margin: 4px 0 0;
+    color: #777;
+    font-size: 0.8rem;
+}
+
+.producto-item .info .calificacion {
+    margin: 4px 0 0;
+    color: #aaa;
+    font-size: 0.75rem;
+}
+
+.producto-item .precio {
+    color: #c0622a;
+    font-weight: bold;
+}
+
+/*
+======================================
+Bloque de preguntas frecuentes
+======================================
+*/
+.targeta-faq {
+    background-color: rgb(241, 241, 241);
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+.faq-titulo {
+    margin-bottom: 10px;
+}
+
+.faq-summary {
+    max-width: 1100px;
+    padding: 0 30px 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.faq-contenido {
+    max-width: 1100px;
+    padding: 0 30px 20px;
+}
+
+.faq-contenido p {
+    margin: 0;
+    color: #777;
+    font-size: 0.9rem;
+}

@@ -1,0 +1,227 @@
+/*
+======================================
+perfil.css
+Estilos exclusivos para perfil.html
+======================================
+*/
+
+/*
+======================================
+Bloque de tarjeta genérica
+======================================
+*/
+
+.card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+.card-subtitulo {
+    font-size: 0.8rem;
+    color: #777;
+    margin: 0 0 15px;
+    text-transform: uppercase;
+}
+
+/*
+======================================
+Bloque de tarjeta de usuario
+======================================
+*/
+
+.perfil-usuario {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.perfil-usuario img {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.perfil-usuario .nombre {
+    margin: 0;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.perfil-usuario .email {
+    margin: 4px 0 0;
+    color: #777;
+    font-size: 0.85rem;
+}
+
+.perfil-usuario .miembro {
+    margin: 4px 0 0;
+    color: #aaa;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+}
+
+/*
+======================================
+Bloque de datos personales
+======================================
+*/
+
+.datos-personales .campo-dato {
+    margin-bottom: 12px;
+}
+
+.datos-personales .campo-dato + .campo-dato {
+    border-top: 1px solid #ddd;
+    padding-top: 12px;
+}
+
+.datos-personales .campo-dato .etiqueta {
+    margin: 0;
+    font-size: 0.8rem;
+    color: #aaa;
+}
+
+.datos-personales .campo-dato .valor {
+    margin: 4px 0 0;
+    font-size: 0.95rem;
+}
+
+progress,
+meter {
+    accent-color: #c0622a;
+}
+
+/*
+======================================
+Bloque de mis pedidos
+======================================
+*/
+
+.mis-pedidos-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.mis-pedidos-header p {
+    font-size: 0.8rem;
+    color: #777;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.mis-pedidos-header a {
+    color: #777;
+    text-decoration: none;
+    font-size: 0.85rem;
+    padding: 0;
+}
+
+.pedido-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 12px;
+}
+
+.pedido-item + .pedido-item {
+    border-top: 1px solid #ddd;
+    padding-top: 12px;
+}
+
+.pedido-item img {
+    width: 55px;
+    height: 55px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.pedido-item .info {
+    flex: 1;
+}
+
+.pedido-item .info .nombre {
+    margin: 0;
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+.pedido-item .info .fecha {
+    margin: 4px 0 0;
+    color: #aaa;
+    font-size: 0.8rem;
+}
+
+.pedido-item .precio {
+    color: #c0622a;
+    font-weight: bold;
+    margin: 0;
+}
+
+/*
+======================================
+Bloque de tabla de compras
+======================================
+*/
+
+.tabla-compras {
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.tabla-compras table {
+    text-align: center;
+    width: 100%;
+}
+
+.tabla-compras th {
+    background-color: #c0622a;
+    color: #ddd;
+}
+
+.tabla-compras img {
+    width: 75px;
+    height: 75px;
+}
+
+/*
+======================================
+Bloque de acciones del perfil
+======================================
+*/
+
+.perfil-acciones {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-editar-perfil {
+    flex: 1;
+    padding: 15px;
+    border: 2px solid #c0622a;
+    background-color: white;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.btn-cerrar-sesion {
+    flex: 1;
+    padding: 15px;
+    background-color: #c0622a;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
